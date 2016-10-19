@@ -1,10 +1,10 @@
-## A continuación la configuración a realizar en XAMPP;
+## A continuación la configuración a realizar en XAMPP:
 
 **- En el archivo "php.ini" descomentar la siguiente linea de código y agregar la ruta que se indica.**
 
 **sendmail_path = "\"C:\xampp\sendmail\sendmail.exe\" -t"**
 
-- Comentar la siguiente(Dpendiendo de la versión de XAMPP que se este utilizando aparecerá o no esta linea de codigo, encaso no aparezca omitir este paso)
+- Comentar la siguiente(Dependiendo de la versión de XAMPP que se este utilizando aparecerá o no esta linea de código, encaso no aparezca omitir este paso)
 
 **;sendmail_path="C:\xampp\mailtodisk\mailtodisk.exe"**
 
